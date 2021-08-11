@@ -5,7 +5,7 @@ To run the simulation, simply use this code
 ```python
 from pysimbotlib.core import PySimbotApp
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     app = PySimbotApp()
     app.run()
 ```
