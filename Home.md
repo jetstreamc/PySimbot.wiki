@@ -1,6 +1,6 @@
 ## Welcome to the PySimbot wiki
 
-This wiki is the documentation of the (PySimbot)[/jetstreamc/PySimbot] project. It provides the information about the usages, examples, and code implementation.
+This wiki is the documentation of the [PySimbot](/jetstreamc/PySimbot) project. It provides the information about the usages, examples, and code implementation.
 
 ### What is PySimbot?
 
