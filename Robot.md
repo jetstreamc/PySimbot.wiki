@@ -4,7 +4,7 @@ In PySimbot, Robot is displayed by the circle as shown in the below image. The s
 
 [[/images/robot.png|Robot Image]]
 
-## Robot sensors
+## Sensors
 Two kinds of robot sensors are defined.
 
 * **8 distance sensors**
@@ -15,7 +15,7 @@ Two kinds of robot sensors are defined.
 
     Measuring the angle in degree (-180 to 180) from the robot center position to the specified food. If the food is on the left of robot the angle will be negative. If the food is on the right of the robot the angle will be positive.
 
-## Robot movements
+## Movements
 Two operations allowed for changing the robot position and turning angle.
 
 * **turn( `degree` )** 
