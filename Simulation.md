@@ -29,7 +29,7 @@ By default, you cannot manually control a robot. However, the WASD keys can be e
 - S - move the robot 5 pixels backward.
 - D - right turn the robot 5 degrees around its center.
 
-You can run, test, and see how the robot moves on the map.
+After passing the `enable_wasd_control=True` argument to the constructor. You can try to move the robot on the map using WASD keys.
 
 ```python
 from pysimbotlib.core import PySimbotApp
@@ -41,7 +41,7 @@ if __name__ == '__main__':
 
 ## Defining the maximum simulation tick
 
-`max_tick` is the maximum number of frame for a simulation. To define the `max_tick` options , you can run the simulation with the given arguments. The code below sets the `max_tick` to 1000 iterations. After 1000 iterations, the simulation will terminate.
+`max_tick` is the maximum number of frames for a simulation. To define the `max_tick` option, you can pass `max_tick` argument to a PySimbotApp constructor as same as passing the `enable_wasd_control`. The code below sets the `max_tick` to 1000 iterations. After 1000 iterations, the simulation will terminate.
 
 ```python
 from pysimbotlib.core import PySimbotApp
@@ -75,4 +75,4 @@ You can configure the PySimbotApp in several ways by passing the parameters to t
 | `save_wasd_history`          | bool              | Enable/Disable the WASD history. In each simulation, the values of `distance()`, `smell()`, `move` and `turn` when user control the robots would be recorded to file. |
 | `robot_see_each_other`       | bool              | Enable/Disable the robot to see the other robots. This also related to distance calculation and robot-to-robot collision. |
 
-To see how each option works, the fast way is to try the examples. See more in [[Examples]].
+To see how each option works, the fast way is to try the examples. See more in the [[Examples]] page.
