@@ -32,8 +32,6 @@ if __name__ == '__main__':
 
 ## More Simulation Options
 
-To adjust the simulation options such as `max_tick`, you can do run the simulation with the given arguments.
-
 You can configure the PySimbotApp in several ways by passing the parameters to the PySimbotApp's constructor.
 
 |  parameter                   |Type               |  description                                                                            |
