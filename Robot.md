@@ -31,7 +31,7 @@ Two operations allowed for changing the robot position and turning angle.
 We design the robot class based on the concept of Object-Oriented Programming (OOP).
 Robot is the class in the `pysimbotlib.core`. It defines the basic functions of the robot such as sensing the distances around, moving and turning.
 
-The robot class contains following properties and methods.
+The [Robot Class](/jetstreamc/PySimbot/blob/master/pysimbotlib/core/Robot.py) contains following properties and methods.
 
 |     Property      |        Type       |                             Description                             |
 |:------------------|:-----------------:|:--------------------------------------------------------------------|
@@ -55,7 +55,7 @@ The robot class contains following properties and methods.
 
 You can create your own Robot code by extends the pysimbotlib.core.Robot class. The `update()` method should make a robot move based on the sensor.
 
-```
+```python
 class CircularRobot(Robot):
     def update(self):
         self.move(5)
@@ -64,6 +64,8 @@ class CircularRobot(Robot):
 
 By passing your own class as a parameter of PySimbotApp constructor, the simulation will replace the default robot with your own robot.
 
-```
-app = PySimbotApp(robot_cls=CircularRobot)
+```python
+if __name__ == "__main__":
+    app = PySimbotApp(robot_cls=CircularRobot)
+    app.run()
 ```
