@@ -10,7 +10,7 @@ if __name__ == "__main__":
     app.run()
 ```
 
-## Control the robot manually
+## Controlling the robot manually
 
 By default, we cannot manually control a robot. However, the WASD keys can be enabled for the testing purpose.
 - W to move the robot 5 pixels forward.
@@ -30,7 +30,20 @@ if __name__ == '__main__':
 
 > See more in [Example1](/example1_wasd_robot.py)
 
-## More options
+## Defining the maximum simulation tick
+
+`max_tick` is the maximum number of frame for a simulation. To define the `max_tick` options , you can do run the simulation with the given arguments.
+
+```python
+from pysimbotlib.core import PySimbotApp
+
+if __name__ == '__main__':
+    app = PySimbotApp(max_tick=1000)
+    app.run()
+```
+
+
+## Available options
 
 You can configure the PySimbotApp in several ways by passing the parameters to the PySimbotApp's constructor.
 
@@ -53,3 +66,5 @@ You can configure the PySimbotApp in several ways by passing the parameters to t
 | `food_move_after_eat`        | bool              | Enable/Disable changing position of food after the robot eat.                           |
 | `save_wasd_history`          | bool              | Enable/Disable the WASD history. In each simulation, the values of `distance()`, `smell()`, `move` and `turn` when user control the robots would be recorded to file. |
 | `robot_see_each_other`       | bool              | Enable/Disable the robot to see the other robots. This also related to distance calculation and robot-to-robot collision. |
+
+To see how each option works, the fast way is to try the examples. See more in [[Examples]] page.
