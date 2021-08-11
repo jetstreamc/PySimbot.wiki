@@ -1,6 +1,10 @@
-## Running the simulation
+Simulation of the PySimbot mimics the movement of the mobile robot that pretends to reach the food (or objectives) with the given sets of sensors and possible movement in the given environment i.e. bounded in the walls or many obstacles.
 
-To run the simulation, simply use this code
+[[/images/simbot1.png|Screenshot]]
+
+## Start the simulation
+
+To start the simulation, simply run the code (which provided in [[Examples]])
 
 ```python
 from pysimbotlib.core import PySimbotApp
@@ -10,13 +14,13 @@ if __name__ == '__main__':
     app.run()
 ```
 
-## Controlling the robot manually
+## Control the robot manually
 
-By default, we cannot manually control a robot. However, the WASD keys can be enabled for the testing purpose.
-- W to move the robot 5 pixels forward.
-- S to move the robot 5 pixels backward.
-- A to turn the robot 5 degrees to the left.
-- D to turn the robot 5 degrees to the right.
+By default, you cannot manually control a robot. However, the WASD keys can be enabled for the testing purpose.
+- W - move the robot 5 pixels forward.
+- S - move the robot 5 pixels backward.
+- A - turn the robot 5 degrees to the left.
+- D - turn the robot 5 degrees to the right.
 
 You can run, test, and see how the robot moves on the map.
 
@@ -27,8 +31,6 @@ if __name__ == '__main__':
     app = PySimbotApp(enable_wasd_control=True)
     app.run()
 ```
-
-> See more in [Example1](/example1_wasd_robot.py)
 
 ## Defining the maximum simulation tick
 
@@ -42,8 +44,7 @@ if __name__ == '__main__':
     app.run()
 ```
 
-
-## Available options
+## Simulation options
 
 You can configure the PySimbotApp in several ways by passing the parameters to the PySimbotApp's constructor.
 
@@ -67,4 +68,4 @@ You can configure the PySimbotApp in several ways by passing the parameters to t
 | `save_wasd_history`          | bool              | Enable/Disable the WASD history. In each simulation, the values of `distance()`, `smell()`, `move` and `turn` when user control the robots would be recorded to file. |
 | `robot_see_each_other`       | bool              | Enable/Disable the robot to see the other robots. This also related to distance calculation and robot-to-robot collision. |
 
-To see how each option works, the fast way is to try the examples. See more in [[Examples]] page.
+To see how each option works, the fast way is to try the examples. See more in [[Examples]].
