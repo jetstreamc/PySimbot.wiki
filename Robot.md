@@ -1,6 +1,6 @@
-## Displaying robot in PySimbot
+## Robot in PySimbot
 
-In PySimbot, Robot is shown by the circle. The stripe in the circle indicates the front side of the robot.
+In PySimbot, Robot is displayed by the circle as shown in the below image. The stripe in the circle indicates the front side of the robot.
 
 [[/images/robot.png|Robot Image]]
 
