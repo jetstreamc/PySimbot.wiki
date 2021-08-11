@@ -1,6 +1,12 @@
 ## Running the simulation
 
-To run the simulation, you can have several options 
+To run the simulation, use this code
+
+```
+if __name__ == "__main__":
+    app = PySimbotApp()
+    app.run()
+```
 
 
 ## Simulation Options
