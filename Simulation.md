@@ -30,7 +30,7 @@ if __name__ == '__main__':
 
 > See more in [Example1](/example1_wasd_robot.py)
 
-## More Simulation Options
+## More options
 
 You can configure the PySimbotApp in several ways by passing the parameters to the PySimbotApp's constructor.
 
