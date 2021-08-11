@@ -1,4 +1,4 @@
-Simulation of the PySimbot mimics the movement of the mobile robot that pretends to reach the food (or objectives) with the given sets of sensors and possible movement in the given environment i.e. bounded in the walls or many obstacles.
+Simulation of the PySimbot mimics the movement of the mobile robot that pretends to reach the food (or objective) with the given sets of sensors and possible movement in the given environment i.e. bounded in the walls or many obstacles.
 
 [[/images/simbot1.png|Screenshot]]
 
