@@ -11,6 +11,6 @@
 - for Linux, `pip3 install -r requirements_linux.txt`
 
 ## Support Platforms
-|     OS      |  Python Version  |     Test result   |
+|     OS      |  Python version  |     Test result   |
 |:-----------:|:----------------:|:-----------------:|
 | Windows 10  | 3.6.8            | Pass              |
