@@ -1,4 +1,4 @@
-### [[Home]]
+### [[Welcome]]
 ### [[Installation]]
 ### [[Robot]]
 ### [[Simulation]]
