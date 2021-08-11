@@ -1,9 +1,5 @@
 
-## Robot
-`pysimbotlib.core.Robot` defines the basic functions of the robot. 
-We can control the robot by the WASD keys and see how it moves on the map.
-
-> See more in [Example1](/example1_wasd_robot.py)
+The `pysimbotlib.core.Robot` class defines the basic functions of the robot such as sensing the distances around, moving and turning.
 
 ### Robot sensors
 In simulation, two kinds of sensors are defined.
@@ -19,7 +15,7 @@ Measuring the angle in degree (-180 to 180) from the robot center position to th
 > See more in [Example2](/example2_sensors.py)
 
 ### Robot movements
-To move the robot, two operations are allowed.
+To change the robot position and turning angle, two operations are allowed.
 
 - **turn( `degree` )** 
 
