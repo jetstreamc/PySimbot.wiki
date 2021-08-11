@@ -1,6 +1,6 @@
-### [[Getting Start]]
+### [[Home]]
 ### [[Installation]]
 ### [[Robot]]
 ### [[Simulation]]
-### Examples
+### [[Examples]]
 > ### [[Basic Examples]]
