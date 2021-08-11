@@ -1,15 +1,36 @@
 ## Running the simulation
 
-To run the simulation, use this code
+To run the simulation, simply use this code
 
-```
+```python
+from pysimbotlib.core import PySimbotApp
+
 if __name__ == "__main__":
     app = PySimbotApp()
     app.run()
 ```
 
+## Control the robot manually
 
-## Simulation Options
+By default, we cannot manually control a robot. However, the WASD keys can be enabled for the testing purpose.
+- W to move the robot 5 pixels forward.
+- S to move the robot 5 pixels backward.
+- A to turn the robot 5 degrees to the left.
+- D to turn the robot 5 degrees to the right.
+
+You can run, test, and see how the robot moves on the map.
+
+```python
+from pysimbotlib.core import PySimbotApp
+
+if __name__ == '__main__':
+    app = PySimbotApp(enable_wasd_control=True)
+    app.run()
+```
+
+> See more in [Example1](/example1_wasd_robot.py)
+
+## More Simulation Options
 
 To adjust the simulation options such as `max_tick`, you can do run the simulation with the given arguments.
 
