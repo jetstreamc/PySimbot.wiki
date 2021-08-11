@@ -65,7 +65,7 @@ class CircularRobot(Robot):
 By passing your own class as a parameter of PySimbotApp constructor, the simulation will replace the default robot with your own robot.
 
 ```python
-if __name__ == "__main__":
+if __name__ == '__main__':
     app = PySimbotApp(robot_cls=CircularRobot)
     app.run()
 ```
