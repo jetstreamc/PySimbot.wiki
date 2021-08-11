@@ -4,14 +4,21 @@ Simulation of the PySimbot mimics the movement of the mobile robot that pretends
 
 ## Start the simulation
 
-To start the simulation, simply run the code (which provided in [[Examples]])
+To start the simulation, create the script file and named it as main.py
 
 ```python
+
 from pysimbotlib.core import PySimbotApp
 
 if __name__ == '__main__':
     app = PySimbotApp()
     app.run()
+```
+
+In command window, run the command
+
+```shell
+python main.py
 ```
 
 ## Control the robot manually
@@ -34,7 +41,7 @@ if __name__ == '__main__':
 
 ## Defining the maximum simulation tick
 
-`max_tick` is the maximum number of frame for a simulation. To define the `max_tick` options , you can do run the simulation with the given arguments.
+`max_tick` is the maximum number of frame for a simulation. To define the `max_tick` options , you can run the simulation with the given arguments. The code below sets the `max_tick` to 1000 iterations. After 1000 iterations, the simulation will terminate.
 
 ```python
 from pysimbotlib.core import PySimbotApp
