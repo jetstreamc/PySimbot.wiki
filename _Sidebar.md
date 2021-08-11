@@ -2,6 +2,7 @@
 ### [[Installation]]
 ### [[Robot]]
 ### [[Simulation]]
+### [[Logging]]
 ### [[Examples]]
 > ### [[Basic Examples]]
 > ### [[Advanced Examples]]
