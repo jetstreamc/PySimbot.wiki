@@ -25,8 +25,8 @@ python main.py
 
 By default, you cannot manually control a robot. However, the WASD keys can be enabled for the testing purpose.
 - W - move the robot 5 pixels forward.
-- S - move the robot 5 pixels backward.
 - A - turn the robot 5 degrees to the left.
+- S - move the robot 5 pixels backward.
 - D - turn the robot 5 degrees to the right.
 
 You can run, test, and see how the robot moves on the map.
