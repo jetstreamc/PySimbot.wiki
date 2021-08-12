@@ -11,5 +11,6 @@
         - [[Theme]]
         - [[Map]]
         - [[Multiple Robots]]
+        - [[Multiple Objectives]]
     - Advanced Examples
         - [[Custom Robots Creation]]
