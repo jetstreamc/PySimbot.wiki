@@ -20,9 +20,9 @@ The example codes are categorized based on the level of usages.
 
 - Basic Examples
 
-    * [[Example 1: WASD Robot|Example 1]]
-    * [example2_sensors.py](../../blob/master/example2_sensors.py)
-    * [example3_randomwalk_robot.py](../../blob/master/example3_randomwalk_robot.py)
+    * [[WASD Robot]]
+    * [[Sensors]]
+    * [[Extending Robot Class]]
 
 - [[Advanced Examples]]
     * [example4_custom_create_robots.py](../../blob/master/example4_custom_create_robots.py)
