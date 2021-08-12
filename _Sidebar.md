@@ -8,4 +8,6 @@
         - [[WASD Robot]]
         - [[Sensors]]
         - [[Extending Robot Class]]
+        - [[Theme]]
+        - [[Map]]
     - [[Advanced Examples]]
