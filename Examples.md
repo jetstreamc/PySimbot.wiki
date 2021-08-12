@@ -14,9 +14,9 @@ python example3_randomwalk_robot.py
 ...
 ```
 
-## Example codes
+## Available example codes
 
-We categorize the example codes based on the level of usages.
+The example codes are categorized based on the level of usages.
 
 - [[Basic Examples]]
 
