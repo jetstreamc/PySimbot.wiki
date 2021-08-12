@@ -6,6 +6,6 @@
 - [[Examples]]
     - Basic examples
         - [[WASD Robot]]
-        - [[Example 2]]
+        - [[Sensors]]
         - [[Example 3]]
     - [[Advanced Examples]]
