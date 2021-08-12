@@ -1,4 +1,4 @@
-## Running an example code
+## Running an example
 
 Run an example code to understand how PySimbot works for different use cases. You can use
 
@@ -14,7 +14,7 @@ python example3_randomwalk_robot.py
 ...
 ```
 
-## Available example codes
+## Available examples
 
 The example codes are categorized based on the level of usages.
 
