@@ -16,7 +16,7 @@
         * [[Multiple Objectives]]
     - Advanced Examples
         * [[Custom Robots Creation]]
-        * [[Multiple Simulation]]
+        * [[Multiple Simulations]]
         * [[WASD History]]
         * [[Robots can see each other]]
 - Use cases
