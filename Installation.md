@@ -1,8 +1,8 @@
 ## Prerequisite
 
 - Python3: The supported versions currently are [3.6-3.9](https://www.python.org/downloads/)
-- (Optional) Virtualenv: To create the isolated Python environments. See more on [Virtualenv](https://virtualenv.pypa.io/en/latest/)
 - Pip: The package installer for Python.
+- (Optional) Virtualenv: To create the isolated Python environments. See more on [Virtualenv](https://virtualenv.pypa.io/en/latest/)
 
 ## Libraries
 - Use the program such as cmd, powershell, or terminal. The command will be based on your OS.
