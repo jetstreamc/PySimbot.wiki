@@ -1,4 +1,4 @@
-## Example 1: WASD Robot
+## WASD Robot
 
 Manually control the robot by WASD keys. To try this example, run this command
 
