@@ -8,6 +8,7 @@
         - [[WASD Robot]]
         - [[Sensors]]
         - [[Extending Robot Class]]
+        - [[Setting Robot Color]]
         - [[Theme]]
         - [[Map]]
         - [[Multiple Robots]]
