@@ -1,5 +1,3 @@
-## WASD Robot
-
 Manually control the robot by WASD keys. To try this example, run this command
 
 ```shell
