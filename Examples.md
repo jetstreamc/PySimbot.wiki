@@ -23,11 +23,11 @@ The example codes are categorized based on the level of usages.
     * [[WASD Robot]]
     * [[Sensors]]
     * [[Extending Robot Class]]
-    * [[Theme]] [example7_set_ui_theme.py](../../blob/master/example7_set_ui_theme.py)
-    * [[Map]] [example8_set_map.py](../../blob/master/example8_set_map.py)
+    * [[Theme]]
+    * [[Map]]
 
-- [[Advanced Examples]]
-    * [example4_custom_create_robots.py](../../blob/master/example4_custom_create_robots.py)
+- Advanced Examples
+    * [[Custom Robot Creation]]
     * [example5_multiple_simulation.py](../../blob/master/example5_multiple_simulation.py)
     * [example6_multiple_simulation_advanced.py](../../blob/master/example6_multiple_simulation_advanced.py)
     * [example9_wasd_robot_with_history.py](../../blob/master/example9_wasd_robot_with_history.py)
