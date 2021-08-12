@@ -18,9 +18,9 @@ python example3_randomwalk_robot.py
 
 The example codes are categorized based on the level of usages.
 
-- [[Basic Examples]]
+- Basic Examples
 
-    * [example1_wasd_robot.py](../../blob/master/example1_wasd_robot.py)
+    * [[Example 1: WASD Robot|Example 1]]
     * [example2_sensors.py](../../blob/master/example2_sensors.py)
     * [example3_randomwalk_robot.py](../../blob/master/example3_randomwalk_robot.py)
 
