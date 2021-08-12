@@ -19,3 +19,5 @@
         * [[Multiple Simulation]]
         * [[WASD History]]
         * [[Robots can see each other]]
+- Use cases
+    - Reactive Robot
