@@ -23,6 +23,7 @@ The example codes are categorized based on the level of usages.
     * [[WASD Robot]]
     * [[Sensors]]
     * [[Extending Robot Class]]
+    * [[Robot Stuck]]
     * [[Theme]]
     * [[Map]]
     * [[Multiple Robots]]
@@ -33,4 +34,3 @@ The example codes are categorized based on the level of usages.
     * [[Multiple Simulation]]
     * [[WASD History]]
     * [[Robots can see each other]]
-    * [example12_wasd_collision_avoidance_robot.py](../../blob/master/example12_wasd_collision_avoidance_robot.py)
