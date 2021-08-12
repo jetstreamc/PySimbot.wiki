@@ -23,6 +23,7 @@ The example codes are categorized based on the level of usages.
     * [[WASD Robot]]
     * [[Sensors]]
     * [[Extending Robot Class]]
+    * [[Setting Robot Color]]
     * [[Robot Stuck]]
     * [[Theme]]
     * [[Map]]
