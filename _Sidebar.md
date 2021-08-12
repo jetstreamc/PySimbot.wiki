@@ -10,4 +10,6 @@
         - [[Extending Robot Class]]
         - [[Theme]]
         - [[Map]]
-    - [[Advanced Examples]]
+        - [[Multiple Robots]]
+    - Advanced Examples
+        - [[Custom Robots Creation]]
