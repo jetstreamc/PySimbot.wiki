@@ -24,7 +24,7 @@ class MyRobot(Robot):
         self.move(1)
 ```
 
-MyRobot is the class that extends from `pysimbotlib.core.Robot` class. The logic of movement is wrapped in the `update(self)` method. The sensor values are retrieved by the instance's methods: `self.distance()` and `self.smell()`. The robot then checks for three distance sensors at front, front-right, and front-left of the robot as well as the smell sensor. The robot actions such as `turn()` and `move()` are performed based on these sensor values.
+MyRobot is the class that extends from `pysimbotlib.core.Robot` class. The logic of movement is wrapped in the `update(self)` method. The sensor values are retrieved by the instance's methods: `self.distance()` and `self.smell()`. The robot then checks for three distance sensors at front, front-right, and front-left of the robot as well as the smell sensor. The robot actions such as `self.turn()` and `self.move()` are performed based on these sensor values.
 
 Based on MyRobot class, PySimbot can create the robot by your robot class. To do this, pass the MyRobot class to the PySimbotApp constructor.
 
