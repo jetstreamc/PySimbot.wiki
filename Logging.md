@@ -1,15 +1,16 @@
 ## Simulation Log
 
-You can see the messages in the command window while running an example. It shows the simulation logs. 
-Logs message show the current status of the application and will be automatically saved to .txt file.
+While running the example such as [example2_sensors.py](/jetstreamc/PySimbot/blob/master/example2_sensors.py), you can see the messages in the command window. It shows the simulation logs.
 
 [[/images/logging.png|Screenshot of Logging]]
 
-## Build your own logs
+Log messages will show the current status of the PySimbotApp and it will automatically save to .txt file.
 
-Since PySimbot used [Kivy](https://kivy.org) as the engine, Logging system is already provided by [Kivy's Logger](https://kivy.org/doc/stable/api-kivy.logger.html) module.
+## Create your own message logs
 
-You can integrate the Kivy's module to the PySimbot by this code.
+Since PySimbot is made on top of [Kivy](https://kivy.org) engine, Logging system is already provided by [Kivy's Logger](https://kivy.org/doc/stable/api-kivy.logger.html) module.
+
+You can integrate the Kivy's module to the PySimbot by the below code. It is the manually-controlled robot that reports the sensors values to Logger.
 
 ```python
 from pysimbotlib.core import PySimbotApp, Robot
@@ -18,18 +19,26 @@ from kivy.config import Config
 
 Config.set('kivy', 'log_level', 'info')
 
-class ExplorationRobot(Robot):
+class ExplorerRobot(Robot):
     def update(self):
         Logger.info("Smell Angle: {0}".format(self.smell()))
         Logger.info("Distance: {0}".format(self.distance()))
 
 if __name__ == '__main__':
-    app = PySimbotApp(robot_cls=ExplorationRobot, enable_wasd_control=True)
+    app = PySimbotApp(robot_cls=ExplorerRobot, enable_wasd_control=True)
     app.run()
 ```
 
-To create your own logs, you can specify two tags: **log_level** and **user's tag**.
+In the above code, the `Logger.info()` command generates the message with the `INFO` log_level. 
 
-The above code provide the logs in which the **log_level** is `INFO`, and **user's tag** is `Smell` and `Distance`.
+The above code will provide two **user's tag** which are `Smell` and `Distance`.
 
-For more information on Logging, see [Kivy's Logger](https://kivy.org/doc/stable/api-kivy.logger.html)
+Note that. The message that is passed to the function contains the comma ( : ) sign to separate the user's tag and message.
+
+> Both user's tag and message are passed to the Logger function by using comma ( : ) sign to indicate the ends of the user's tag.
+
+## More on Logging
+
+You may configure the [Kivy's Config](https://kivy.org/doc/stable/api-kivy.config.html) to enable/disable the log, control the minimum log level, set the log file path, or the maximum messages in the log file.
+
+For more information on Logging, see [Kivy's Logger](https://kivy.org/doc/stable/api-kivy.logger.html) module.
