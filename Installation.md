@@ -13,4 +13,4 @@
 ## Support Platforms
 |     OS      |  Python version  |     Test result   |
 |:-----------:|:----------------:|:-----------------:|
-| Windows 10 64-bit | 3.6.8            | Pass              |
+| Windows 10 64-bit | 3.6            | Pass              |
