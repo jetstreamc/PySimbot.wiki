@@ -5,7 +5,7 @@
 - [[Logging]]
 - [[Examples]]
     - Basic examples
-        - [[Example 1]]
+        - [[WASD Robot]]
         - [[Example 2]]
         - [[Example 3]]
     - [[Advanced Examples]]
