@@ -7,5 +7,5 @@
     - Basic examples
         - [[WASD Robot]]
         - [[Sensors]]
-        - [[Example 3]]
+        - [[Extending Robot Class]]
     - [[Advanced Examples]]
