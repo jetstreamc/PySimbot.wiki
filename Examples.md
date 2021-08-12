@@ -30,6 +30,7 @@ The example codes are categorized based on the level of usages.
 
 - Advanced Examples
     * [[Custom Robots Creation]]
+    * [[Multiple Simulation]]
     * [example5_multiple_simulation.py](../../blob/master/example5_multiple_simulation.py)
     * [example6_multiple_simulation_advanced.py](../../blob/master/example6_multiple_simulation_advanced.py)
     * [example9_wasd_robot_with_history.py](../../blob/master/example9_wasd_robot_with_history.py)
