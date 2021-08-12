@@ -58,7 +58,11 @@ if __name__ == '__main__':
     app.run()
 ```
 
-You may save & run the given code and see the result.
+You may save & run the given code and see the result. In case that you save as `main.py`, you can run by enter the command
+
+```shell
+python main.py
+```
 
 There are many examples that extend the Robot class such as example 
 [2](/jetstreamc/PySimbot/blob/master/example2_sensors.py), 
@@ -68,9 +72,8 @@ There are many examples that extend the Robot class such as example
 [6](/jetstreamc/PySimbot/blob/master/example6_multiple_simulation_advanced.py), 
 [10](/jetstreamc/PySimbot/blob/master/example10_robot_see_each_other.py), 
 [11](/jetstreamc/PySimbot/blob/master/example11_multiple_objectives.py), 
-and [12](/jetstreamc/PySimbot/blob/master/example12_wasd_collision_avoidance_robot.py)
-
-For instance, you want to run the example 3, enter the command
+and [12](/jetstreamc/PySimbot/blob/master/example12_wasd_collision_avoidance_robot.py). 
+If you want to run the example 3, you can enter the command
 ```
 python example3_randomwalk_robot.py
 ```
