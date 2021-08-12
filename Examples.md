@@ -33,5 +33,4 @@ The example codes are categorized based on the level of usages.
     * [[Multiple Simulation]]
     * [[WASD History]]
     * [[Robots can see each other]]
-    * [example11_multiple_objectives.py](../../blob/master/example11_multiple_objectives.py)
     * [example12_wasd_collision_avoidance_robot.py](../../blob/master/example12_wasd_collision_avoidance_robot.py)
