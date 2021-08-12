@@ -25,6 +25,8 @@ The example codes are categorized based on the level of usages.
     * [[Extending Robot Class]]
     * [[Theme]]
     * [[Map]]
+    * [[Multiple Robots]]
+    * [[Multiple Objectives]]
 
 - Advanced Examples
     * [[Custom Robots Creation]]
