@@ -8,6 +8,7 @@
         * [[WASD Robot]]
         * [[Sensors]]
         * [[Extending Robot Class]]
+        * [[Frame Interval]]
         * [[Setting Robot Color]]
         * [[Robot Stuck]]
         * [[Theme]]
