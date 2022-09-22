@@ -34,7 +34,7 @@ PySimbot allows customization of many experiments. You can configure the class o
 `max_tick` is the maximum number of time steps for a simulation. 
 
 To define these options, you can pass arguments to a PySimbotApp constructor as same as passing the `enable_wasd_control` in the first example. 
-The code below create own [[Robot]] class called RandomWalkRobot, make it to have the random movement and sets the `max_tick` to 1000 iterations. Thus, the RandomWalkRobot will run in simulation for 1000 iterations, then the simulation will terminate.
+The code below create own [[Robot]] class called `RandomWalkRobot`, make it to have the random movement and sets the `max_tick` to 1000 iterations. Thus, `RandomWalkRobot` will run in simulation for 1000 iterations, then the simulation will terminate.
 
 The RandomWalkRobot implements `update(self)`. It is the method that overrides the ability of the default Robot. This method will be run every time the simulation timer is ticked.
 
