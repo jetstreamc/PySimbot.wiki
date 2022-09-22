@@ -2,17 +2,6 @@ In PySimbot, Robot is displayed by the circle as shown in the below image. The s
 
 [[/images/robot.png | height=150px]]
 
-## Sensors
-Two kinds of robot sensors are defined.
-
-* **8 distance sensors**
-    
-    Measuring the distance from the edge of the robot to the obstacle and wall. The sensor are located around the robots in 8 directions (+45 degrees for every sensor starting from the robot front edge). These sensors has operational length of 100 pixels. If there is no obstacle and wall in the operation  range, the sensors will return 100.
-
-* **1 smell sensor**
-
-    Measuring the angle in degree (-180 to 180) from the robot center position to the specified food. If the food is on the left of robot the angle will be negative. If the food is on the right of the robot the angle will be positive.
-
 ## Movements
 Two operations allowed for changing the robot position and turning angle.
 
@@ -23,3 +12,14 @@ Two operations allowed for changing the robot position and turning angle.
 * **move( `step` )** 
 
     To go forward or backward for `step` pixels. Use positive value to go forward and negative value to go backward.
+
+## Sensors
+Two kinds of robot sensors are defined.
+
+* **8 distance sensors**
+    
+    Measuring the distance from the edge of the robot to the obstacle and wall. The sensor are located around the robots in 8 directions (+45 degrees for every sensor starting from the robot front edge). These sensors has operational length of 100 pixels. If there is no obstacle and wall in the operation  range, the sensors will return 100.
+
+* **1 smell sensor**
+
+    Measuring the angle in degree (-180 to 180) from the robot center position to the specified food. If the food is on the left of robot the angle will be negative. If the food is on the right of the robot the angle will be positive.
