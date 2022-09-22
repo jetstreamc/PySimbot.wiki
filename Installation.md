@@ -7,7 +7,7 @@
 ## Libraries
 - Use the program such as CMD, Powershell, or Terminal. The installation command is based on pip.
   ```
-  pip install -r requirements_windows.txt
+  pip install -r requirements.txt
   ```
 
 ## Support Platforms
