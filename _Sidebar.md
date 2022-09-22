@@ -4,8 +4,8 @@
     - [[Welcome to PySimbot World]]
     - [[Customize your Robot]]
 - Concept
-    - [[Robot]]
     - [[Simulation]]
+    - [[Robot]]
     - [[Logging]]
 - [[API]]
 - [[Examples]]
