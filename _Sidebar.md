@@ -1,6 +1,8 @@
 - [[Home]]
 - [[Installation]]
 - [[Getting Started]]
+    - [[Welcome to PySimbot World]]
+    - [[Create your Robot]]
 - [[Robot]]
 - [[Simulation]]
 - [[Logging]]
