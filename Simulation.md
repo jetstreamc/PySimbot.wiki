@@ -1,4 +1,4 @@
-Simulation of the PySimbot is to experiment the robot navigation script. The robot will be moved according to your Python code. You can see how the robot moves.
+Simulation of the PySimbot is to experiment the robot navigation script. The robot will be moved according to your Python code. You can see how the robot moves in PySimbot window.
 
 [[/images/simbot1.png| height=400px]]
 
