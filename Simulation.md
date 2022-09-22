@@ -21,7 +21,7 @@ In command window, run the command
 python main.py
 ```
 
-After running the command above, the simulation window will be shown. It is created by the PySimbot's default configuration. When the simulation starts, the timer on the right panel will start counting to default `max_tick`. However, robot stays still because we have not programmed it yet.
+After running the command above, the simulation window will be shown. It is created by the PySimbot's default configuration. When the simulation starts, the timer on the right panel will start counting. However, robot stays still because its PySimbot default Robot which has no command.
 
 # Configure the simulation
 
