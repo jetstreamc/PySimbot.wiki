@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Installation]]
+- [[Getting Started]]
 - [[Robot]]
 - [[Simulation]]
 - [[Logging]]
