@@ -1,7 +1,9 @@
 # API
 This section provides list and description of PySimbot objects.
 
-## Robot Class
+- [Robot](#Robot)
+
+## Robot
 
 We design the robot class based on the concept of Object-Oriented Programming (OOP).
 Robot is the class in the `pysimbotlib.core`. It defines the basic functions of the robot such as sensing the distances around, moving and turning.
