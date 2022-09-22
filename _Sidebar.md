@@ -3,11 +3,11 @@
 - [[Getting Started]]
     - [[Welcome to PySimbot World]]
     - [[Customize your Robot]]
-- [[Concept]]
+- Concept
+    - [[Robot]]
+    - [[Simulation]]
+    - [[Logging]]
 - [[API]]
-- [[Robot]]
-- [[Simulation]]
-- [[Logging]]
 - [[Examples]]
     - Basic examples
         * [[WASD Robot]]
