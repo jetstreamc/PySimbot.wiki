@@ -1,6 +1,6 @@
-Simulation of the PySimbot mimics the movement of the mobile robot that pretends to reach the food (or objective) with the given set of sensors and possible movements in the given environment. The robot is bounded by the wall and cannot move pass through the obstacles.
+Simulation of the PySimbot is to experiment the navigation script. The robot will be moved according to your Python code. You can see how the robot moves.
 
-[[/images/simbot1.png|Screenshot]]
+[[/images/simbot1.png| height=400px]]
 
 ## Start the simulation
 
@@ -21,27 +21,22 @@ In command window, run the command
 python main.py
 ```
 
-## Control the robot manually
+After running the command above, the simulation window will be shown. It is created by the PySimbot's default configuration. When the simulation starts, the timer on the right panel will start counting to default `max_tick`. However, robot stays still because we have not programmed it yet.
 
-By default, you cannot manually control a robot. However, you can enable the WASD keys for the testing purpose.
-- W - move the robot 5 pixels forward.
-- A - left turn the robot 5 degrees around its center.
-- S - move the robot 5 pixels backward.
-- D - right turn the robot 5 degrees around its center.
+# Configure the simulation
 
-To enable WASD control, pass the `enable_wasd_control=True` argument to the PySimbotApp constructor. You can try it by running this code.
+PySimbot allows customization of many experiments. You can configure the class of Robot to run in the simulation, the maximum number of time in simulation, robot start position, and so much more.
 
-```python
-from pysimbotlib.core import PySimbotApp
+## Defining robot class and the maximum simulation tick
 
-if __name__ == '__main__':
-    app = PySimbotApp(enable_wasd_control=True)
-    app.run()
-```
+`robot_cls` is the Python class that defines your robot.
 
-## Defining the maximum simulation tick
+`max_tick` is the maximum number of time for a simulation. 
 
-`max_tick` is the maximum number of frames for a simulation. To define the `max_tick` option, you can pass `max_tick` argument to a PySimbotApp constructor as same as passing the `enable_wasd_control`. The code below sets the `max_tick` to 1000 iterations. After 1000 iterations, the simulation will terminate. This code also create own [[Robot]] class called RandomWalkRobot, make it to have the random movement, and use it in the simulation.
+To define these options, you can pass arguments to a PySimbotApp constructor as same as passing the `enable_wasd_control` in the first example. 
+The code below create own [[Robot]] class called RandomWalkRobot, make it to have the random movement and sets the `max_tick` to 1000 iterations. Thus, the RandomWalkRobot will run in simulation for 1000 iterations, then the simulation will terminate.
+
+The RandomWalkRobot implements `update(self)`. It is the method that overrides the ability of the default Robot. This method will be run every time the simulation timer is ticked.
 
 ```python
 from pysimbotlib.core import PySimbotApp, Robot
@@ -57,6 +52,8 @@ class RandomWalkRobot(Robot):
             self.turn(-15)
 
 if __name__ == '__main__':
-    app = PySimbotApp(robot_clas=RandomWalkRobot, max_tick=1000)
+    app = PySimbotApp(robot_cls=RandomWalkRobot, max_tick=1000)
     app.run()
 ```
+
+For the full list of simulation option, see [[API]]
