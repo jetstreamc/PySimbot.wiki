@@ -10,8 +10,8 @@
   pip install -r requirements.txt
   ```
 
-## Support Platforms
-|     OS      |  Python versions  |     Test results   | Testing Dates       |
-|:-----------:|:----------------:|:-----------------:|:-----------------:|
-| Windows 64-bit | 3.6            | Pass              | 12-08-2021     |
-| Windows 64-bit | 3.9            | Pass              | 22-09-2022     |
+## Support OS and Python versions
+|     OS      |  Python versions  |   Test results    | Testing Dates  |
+|:-----------:|:-----------------:|:-----------------:|:--------------:|
+| Windows     | 3.6            | Pass              | 12-08-2021     |
+| Windows     | 3.9            | Pass              | 22-09-2022     |
