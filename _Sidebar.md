@@ -2,7 +2,7 @@
 - [[Installation]]
 - [[Getting Started]]
     - [[Welcome to PySimbot World]]
-    - [[Create your Robot]]
+    - [[Customize your Robot]]
 - [[Robot]]
 - [[Simulation]]
 - [[Logging]]
