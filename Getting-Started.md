@@ -8,4 +8,4 @@ Before going through what PySimbot is capable, assuming
 
 ## Topics
 1. [[Welcome to PySimbot World]]
-2. [[Create your Robot]]
+2. [[Customize your Robot]]
