@@ -3,6 +3,7 @@
 - [[Getting Started]]
     - [[Welcome to PySimbot World]]
     - [[Customize your Robot]]
+- [[API]]
 - [[Robot]]
 - [[Simulation]]
 - [[Logging]]
