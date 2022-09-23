@@ -1,8 +1,10 @@
 You can code your own robot in Python, make it move, and configure to use it in a simulation.
 
-## Extending the Robot class
+## Extend the Robot class
 
-You can create your own Robot code by extends the `pysimbotlib.core.Robot` class. The `update()` method should be overridden and perform a robot logic.
+PySimbot is designed based on the Object-Oriented Programming (OOP) concept.
+
+You can create your own Robot class by extends the PySimbot's default robot class `pysimbotlib.core.Robot`. Then customize the `update()` method by override it by your logic. For the rest, your class will inherit the ability from the default robot class that will handle the methods such as drawing in simulation map, checking for robot collision, eating food etc.
 
 ```python
 from pysimbotlib.core import PySimbotApp, Robot
@@ -13,7 +15,7 @@ class CircularRobot(Robot):
         self.turn(15)
 ```
 
-## Run simulation with your class
+## Configure simulation to run your robot
 
 By passing your robot class as a parameter of PySimbotApp constructor, the simulation will replace the default robot with your own robot.
 
@@ -23,9 +25,9 @@ if __name__ == '__main__':
     app.run()
 ```
 
-## Put them together
+## Put it together
 
-By combining all code segments. You can create a new script file, and name it as main.py
+To combine all code segments into one, you can simply create a new script file e.g. main.py and put it together.
 
 ```python
 from pysimbotlib.core import PySimbotApp, Robot
@@ -45,3 +47,5 @@ Then, in the command window, run the command
 ```shell
 python main.py
 ```
+
+Now, you should see the robot moving in the map by your own robot.
