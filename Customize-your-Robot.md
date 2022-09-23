@@ -1,4 +1,4 @@
-You can create your own robot by Python code, customize it, and configure to use it in a simulation.
+You can code your own robot in Python, make it move, and configure to use it in a simulation.
 
 ## Extending the Robot class
 
