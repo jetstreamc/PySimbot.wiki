@@ -1,4 +1,3 @@
-# API
 This section provides list and description of PySimbot objects.
 
 - [PySimbotApp](#PySimbotApp)
