@@ -23,37 +23,40 @@ python main.py
 
 After running the command above, the simulation window will be shown. It is created by the PySimbot's default configuration. When the simulation starts, the timer on the right panel will start counting. However, robot stays still because its PySimbot default Robot which has no command.
 
-# Configure the simulation
+# Simulation Option
 
-PySimbot allows customization of many experiments. You can configure the class of Robot to run in the simulation, the maximum number of time in simulation, robot start position, and so much more.
+PySimbot allows customization of an experiment. You can configure your own [[Robot]] to run in the simulation, the maximum number of time in simulation, robot start position, and so much more.
 
-## Defining robot class and the maximum simulation tick
+The followings are few examples of the parameter that could be passed to `PySimbotApp` constructor.
 
-`robot_cls` is the Python class that defines your robot.
+- `max_tick` is the maximum number of time steps for a simulation.
 
-`max_tick` is the maximum number of time steps for a simulation. 
+- `robot_default_start_pos` is the initial position to create the robot.
 
-To define these options, you can pass arguments to a PySimbotApp constructor as same as passing the `enable_wasd_control` in the first example. 
-The code below create own [[Robot]] class called `RandomWalkRobot`, make it to have the random movement and sets the `max_tick` to 1000 iterations. Thus, `RandomWalkRobot` will run in simulation for 1000 iterations, then the simulation will terminate.
+For the full list of simulation option, see [[API]]
 
-The RandomWalkRobot implements `update(self)`. It is the method that overrides the ability of the default Robot. This method will be run every time the simulation timer is ticked.
+## Example: maximum simulation tick
+
+By default, time to complete the simulation is 4000 steps. However, to define your own time of the simulation, you can pass arguments to a PySimbotApp constructor as same as passing the `enable_wasd_control` in the first example (See [[Welcome-to-PySimbot-World]]). 
+
+The code below set the `max_tick` to 1000 iterations. Thus, simulation will run only for 1000 iterations, then terminate.
 
 ```python
-from pysimbotlib.core import PySimbotApp, Robot
-import random
-
-class RandomWalkRobot(Robot):
-    def update(self):
-        r = random.randint(0, 3)
-        self.move(5)
-        if r == 1:
-            self.turn(15)
-        elif r == 2:
-            self.turn(-15)
+from pysimbotlib.core import PySimbotApp
 
 if __name__ == '__main__':
-    app = PySimbotApp(robot_cls=RandomWalkRobot, max_tick=1000)
+    app = PySimbotApp(max_tick=1000)
     app.run()
 ```
 
-For the full list of simulation option, see [[API]]
+## Example: default robot starting position
+
+By default, robot will be spawned on the left corner of the map. You may change the initial point of the robot by `robot_default_start_pos` option.
+
+```python
+from pysimbotlib.core import PySimbotApp
+
+if __name__ == '__main__':
+    app = PySimbotApp(robot_default_start_pos=(450, 50))
+    app.run()
+```
