@@ -1,5 +1,4 @@
-# Get started
-PySimbot is the Python library that allows you to simulate the reactive robot navigation procedure. You control the robot movements by the Python code. Your code will be directly run and make the robot moves to target. 
+PySimbot allows you to simulate the robot navigation.
 
 Before going through what PySimbot is capable, assuming
 - PySimbot is already cloned or downloaded to your computer.
