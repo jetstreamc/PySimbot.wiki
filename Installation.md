@@ -6,7 +6,7 @@
 
 ## Libraries
 - Use the program such as CMD, Powershell, or Terminal. The installation command is based on pip.
-  ```
+  ```shell
   pip install -r requirements.txt
   ```
 
