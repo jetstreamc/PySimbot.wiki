@@ -1,12 +1,12 @@
 PySimbot is the Python module that allows you to simulate the robot navigation procedure. You control the robot movements by the Python code. Your code will be directly run and make the robot moves to target. Let's understand the Pysimbot by running the first example.
 
 Set your current directory to your PySimbot
-```
+```shell
 cd <your-path>/PySimbot
 ```
 
 Run the first example
-```
+```shell
 python example1_wasd_robot.py
 ```
 
