@@ -14,7 +14,7 @@ Two operations allowed for changing the robot position and turning angle.
     To go forward or backward for `step` pixels. Use positive value to go forward and negative value to go backward.
 
 ## Sensors
-Two kinds of robot sensors are defined.
+The PySimbot's Robot has two kinds of sensors attached. These sensors are the way to measure the environment such as wall, obstacles, and food.
 
 * **8 distance sensors**
     
