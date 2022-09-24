@@ -1,7 +1,7 @@
-> The purpose of this example is for understanding the sensor and sensor values.
+> The purpose of this example is for understanding how sensor works, and how environment is described by sensor values.
 
 By running this example, PySimbot will create the predefined simulation with WASD control ([[WASD Robot]]).
-Moreover, the sensor values are recorded by the [[Logging]] code and printed out to the command windows.
+Moreover, the sensor values are recorded by the [[Logging]] and printed out to the command windows.
 
 Two kinds of sensor are defined.
 
@@ -51,4 +51,4 @@ In the command window, you should see the result like this.
 
 The key point of this example is to call the `self.distance()` and `self.smell()` in the `update(self)` method.
 
-Full code of this example is available at [example2_sensors.py](../../blob/master/example2_sensors.py)
+Full code of this example is available at [example2_sensors.py](/jetstreamc/PySimbot/blob/master/example2_sensors.py)
