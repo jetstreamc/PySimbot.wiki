@@ -30,6 +30,6 @@ The example codes are categorized based on the level of usages.
 
 - Advanced Examples
     * [[Custom Robots Creation]]
-    * [[Multiple Simulation]]
+    * [[Multiple Simulations]]
     * [[WASD History]]
     * [[Robots can see each other]]
