@@ -1,6 +1,6 @@
 ## Prerequisite
 
-- Python3: The supported versions currently are [3.6-3.10](https://www.python.org/downloads/)
+- Python3: The supported versions currently are [3.9-3.11](https://www.python.org/downloads/)
 - Pip: The package installer for Python.
 - (Optional) Virtualenv: To create the isolated Python environments. See more on [Virtualenv](https://virtualenv.pypa.io/en/latest/)
 
